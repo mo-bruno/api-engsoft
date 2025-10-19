@@ -1,0 +1,440 @@
+{
+	"id": "e7bace3e-7ed2-4cbf-9bb6-f3b0aedc9ab8",
+	"name": "API Engenharia de Software - Mackenzie",
+	"timestamp": "2025-10-19T14:58:36.013Z",
+	"collection_id": "46897124-02a4e7fb-ab6f-4173-990c-43d3085b2b33",
+	"folder_id": 0,
+	"environment_id": "0",
+	"totalPass": 0,
+	"delay": 0,
+	"persist": true,
+	"status": "finished",
+	"startedAt": "2025-10-19T14:58:33.803Z",
+	"totalFail": 0,
+	"results": [
+		{
+			"id": "d0778c84-a670-492a-83f1-f4497f75a406",
+			"name": "1. Hello World",
+			"url": "http://127.0.0.1:5000/",
+			"time": 6,
+			"responseCode": {
+				"code": 200,
+				"name": "OK"
+			},
+			"tests": {},
+			"testPassFailCounts": {},
+			"times": [
+				6
+			],
+			"allTests": [
+				{}
+			]
+		},
+		{
+			"id": "821b09a2-de56-47df-9c10-7bbd54b958d9",
+			"name": "2. POST - Criar Mensagem",
+			"url": "http://127.0.0.1:5000/api/messages",
+			"time": 3,
+			"responseCode": {
+				"code": 201,
+				"name": "CREATED"
+			},
+			"tests": {},
+			"testPassFailCounts": {},
+			"times": [
+				3
+			],
+			"allTests": [
+				{}
+			]
+		},
+		{
+			"id": "211f5670-98e2-447d-9e5a-5c26f7a45c3b",
+			"name": "3. POST - Segunda Mensagem",
+			"url": "http://127.0.0.1:5000/api/messages",
+			"time": 3,
+			"responseCode": {
+				"code": 201,
+				"name": "CREATED"
+			},
+			"tests": {},
+			"testPassFailCounts": {},
+			"times": [
+				3
+			],
+			"allTests": [
+				{}
+			]
+		},
+		{
+			"id": "5432389e-2315-4359-a4e2-bda67e71bbab",
+			"name": "4. GET - Listar Todas Mensagens",
+			"url": "http://127.0.0.1:5000/api/messages",
+			"time": 3,
+			"responseCode": {
+				"code": 200,
+				"name": "OK"
+			},
+			"tests": {},
+			"testPassFailCounts": {},
+			"times": [
+				3
+			],
+			"allTests": [
+				{}
+			]
+		},
+		{
+			"id": "62277319-7b40-4adf-b695-48b840aae249",
+			"name": "5. GET - Mensagem Específica",
+			"url": "http://127.0.0.1:5000/api/messages/1",
+			"time": 3,
+			"responseCode": {
+				"code": 200,
+				"name": "OK"
+			},
+			"tests": {},
+			"testPassFailCounts": {},
+			"times": [
+				3
+			],
+			"allTests": [
+				{}
+			]
+		},
+		{
+			"id": "871739da-6fc5-4981-85e0-336c603eee8e",
+			"name": "6. PUT - Atualizar Mensagem",
+			"url": "http://127.0.0.1:5000/api/messages/1",
+			"time": 3,
+			"responseCode": {
+				"code": 200,
+				"name": "OK"
+			},
+			"tests": {},
+			"testPassFailCounts": {},
+			"times": [
+				3
+			],
+			"allTests": [
+				{}
+			]
+		},
+		{
+			"id": "b0057881-0e6a-4157-ad12-5ca01c0f8440",
+			"name": "7. DELETE - Deletar Mensagem",
+			"url": "http://127.0.0.1:5000/api/messages/2",
+			"time": 3,
+			"responseCode": {
+				"code": 200,
+				"name": "OK"
+			},
+			"tests": {},
+			"testPassFailCounts": {},
+			"times": [
+				3
+			],
+			"allTests": [
+				{}
+			]
+		},
+		{
+			"id": "e57ca86b-2d31-4ab8-bd5d-0517bb81f14a",
+			"name": "8. GET - Erro 404",
+			"url": "http://127.0.0.1:5000/api/messages/999",
+			"time": 2,
+			"responseCode": {
+				"code": 404,
+				"name": "NOT FOUND"
+			},
+			"tests": {},
+			"testPassFailCounts": {},
+			"times": [
+				2
+			],
+			"allTests": [
+				{}
+			]
+		},
+		{
+			"id": "0bee79d1-72f6-4fb7-b99f-ce3b67f0daac",
+			"name": "9. POST - Erro Validação",
+			"url": "http://127.0.0.1:5000/api/messages",
+			"time": 3,
+			"responseCode": {
+				"code": 400,
+				"name": "BAD REQUEST"
+			},
+			"tests": {},
+			"testPassFailCounts": {},
+			"times": [
+				3
+			],
+			"allTests": [
+				{}
+			]
+		},
+		{
+			"id": "1dea8622-494d-4265-ab3d-cc5dd14c17d0",
+			"name": "1. Hello World",
+			"url": "http://127.0.0.1:8000/",
+			"time": 3,
+			"responseCode": {
+				"code": 200,
+				"name": "OK"
+			},
+			"tests": {},
+			"testPassFailCounts": {},
+			"times": [
+				3
+			],
+			"allTests": [
+				{}
+			]
+		},
+		{
+			"id": "77051e13-b416-44af-9256-a687740c95a6",
+			"name": "2. POST - Criar Mensagem",
+			"url": "http://127.0.0.1:8000/api/messages",
+			"time": 4,
+			"responseCode": {
+				"code": 201,
+				"name": "Created"
+			},
+			"tests": {},
+			"testPassFailCounts": {},
+			"times": [
+				4
+			],
+			"allTests": [
+				{}
+			]
+		},
+		{
+			"id": "491a6019-087e-4def-91bf-63ec8f216464",
+			"name": "3. POST - Mensagem Sem Autor",
+			"url": "http://127.0.0.1:8000/api/messages",
+			"time": 3,
+			"responseCode": {
+				"code": 201,
+				"name": "Created"
+			},
+			"tests": {},
+			"testPassFailCounts": {},
+			"times": [
+				3
+			],
+			"allTests": [
+				{}
+			]
+		},
+		{
+			"id": "b0653357-7a32-4239-852f-81ef1db52a33",
+			"name": "4. POST - Terceira Mensagem",
+			"url": "http://127.0.0.1:8000/api/messages",
+			"time": 2,
+			"responseCode": {
+				"code": 201,
+				"name": "Created"
+			},
+			"tests": {},
+			"testPassFailCounts": {},
+			"times": [
+				2
+			],
+			"allTests": [
+				{}
+			]
+		},
+		{
+			"id": "62df06af-17f0-4443-8f5f-b55d01096057",
+			"name": "5. GET - Listar Todas Mensagens",
+			"url": "http://127.0.0.1:8000/api/messages",
+			"time": 3,
+			"responseCode": {
+				"code": 200,
+				"name": "OK"
+			},
+			"tests": {},
+			"testPassFailCounts": {},
+			"times": [
+				3
+			],
+			"allTests": [
+				{}
+			]
+		},
+		{
+			"id": "6141440b-d32f-436e-be3a-4272b2d4d9c9",
+			"name": "6. GET - Mensagem Específica",
+			"url": "http://127.0.0.1:8000/api/messages/1",
+			"time": 3,
+			"responseCode": {
+				"code": 200,
+				"name": "OK"
+			},
+			"tests": {},
+			"testPassFailCounts": {},
+			"times": [
+				3
+			],
+			"allTests": [
+				{}
+			]
+		},
+		{
+			"id": "492fcf49-b4de-4108-8888-3c2e92e8ce0b",
+			"name": "7. PUT - Atualizar Mensagem",
+			"url": "http://127.0.0.1:8000/api/messages/1",
+			"time": 3,
+			"responseCode": {
+				"code": 200,
+				"name": "OK"
+			},
+			"tests": {},
+			"testPassFailCounts": {},
+			"times": [
+				3
+			],
+			"allTests": [
+				{}
+			]
+		},
+		{
+			"id": "df56cf91-dad7-4bd6-9ef8-faad48f05a35",
+			"name": "8. DELETE - Deletar Mensagem",
+			"url": "http://127.0.0.1:8000/api/messages/2",
+			"time": 3,
+			"responseCode": {
+				"code": 200,
+				"name": "OK"
+			},
+			"tests": {},
+			"testPassFailCounts": {},
+			"times": [
+				3
+			],
+			"allTests": [
+				{}
+			]
+		},
+		{
+			"id": "5057aac2-d264-40e9-a218-950d3e4a95dc",
+			"name": "9. GET - Erro 404",
+			"url": "http://127.0.0.1:8000/api/messages/999",
+			"time": 2,
+			"responseCode": {
+				"code": 404,
+				"name": "Not Found"
+			},
+			"tests": {},
+			"testPassFailCounts": {},
+			"times": [
+				2
+			],
+			"allTests": [
+				{}
+			]
+		},
+		{
+			"id": "7e91531e-f5ac-4d52-b9f9-51093dba9907",
+			"name": "10. POST - Erro Validação Pydantic",
+			"url": "http://127.0.0.1:8000/api/messages",
+			"time": 3,
+			"responseCode": {
+				"code": 422,
+				"name": "Unprocessable Content"
+			},
+			"tests": {},
+			"testPassFailCounts": {},
+			"times": [
+				3
+			],
+			"allTests": [
+				{}
+			]
+		}
+	],
+	"count": 1,
+	"totalTime": 58,
+	"collection": {
+		"requests": [
+			{
+				"id": "d0778c84-a670-492a-83f1-f4497f75a406",
+				"method": "GET"
+			},
+			{
+				"id": "821b09a2-de56-47df-9c10-7bbd54b958d9",
+				"method": "POST"
+			},
+			{
+				"id": "211f5670-98e2-447d-9e5a-5c26f7a45c3b",
+				"method": "POST"
+			},
+			{
+				"id": "5432389e-2315-4359-a4e2-bda67e71bbab",
+				"method": "GET"
+			},
+			{
+				"id": "62277319-7b40-4adf-b695-48b840aae249",
+				"method": "GET"
+			},
+			{
+				"id": "871739da-6fc5-4981-85e0-336c603eee8e",
+				"method": "PUT"
+			},
+			{
+				"id": "b0057881-0e6a-4157-ad12-5ca01c0f8440",
+				"method": "DELETE"
+			},
+			{
+				"id": "e57ca86b-2d31-4ab8-bd5d-0517bb81f14a",
+				"method": "GET"
+			},
+			{
+				"id": "0bee79d1-72f6-4fb7-b99f-ce3b67f0daac",
+				"method": "POST"
+			},
+			{
+				"id": "1dea8622-494d-4265-ab3d-cc5dd14c17d0",
+				"method": "GET"
+			},
+			{
+				"id": "77051e13-b416-44af-9256-a687740c95a6",
+				"method": "POST"
+			},
+			{
+				"id": "491a6019-087e-4def-91bf-63ec8f216464",
+				"method": "POST"
+			},
+			{
+				"id": "b0653357-7a32-4239-852f-81ef1db52a33",
+				"method": "POST"
+			},
+			{
+				"id": "62df06af-17f0-4443-8f5f-b55d01096057",
+				"method": "GET"
+			},
+			{
+				"id": "6141440b-d32f-436e-be3a-4272b2d4d9c9",
+				"method": "GET"
+			},
+			{
+				"id": "492fcf49-b4de-4108-8888-3c2e92e8ce0b",
+				"method": "PUT"
+			},
+			{
+				"id": "df56cf91-dad7-4bd6-9ef8-faad48f05a35",
+				"method": "DELETE"
+			},
+			{
+				"id": "5057aac2-d264-40e9-a218-950d3e4a95dc",
+				"method": "GET"
+			},
+			{
+				"id": "7e91531e-f5ac-4d52-b9f9-51093dba9907",
+				"method": "POST"
+			}
+		]
+	}
+}

@@ -1,0 +1,366 @@
+{
+	"info": {
+		"name": "API Engenharia de Software - Mackenzie",
+		"description": "Collection para testes das APIs Flask e FastAPI",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+	},
+	"item": [
+		{
+			"name": "Flask API",
+			"item": [
+				{
+					"name": "1. Hello World",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://127.0.0.1:5000/",
+							"protocol": "http",
+							"host": ["127", "0", "0", "1"],
+							"port": "5000",
+							"path": [""]
+						}
+					}
+				},
+				{
+					"name": "2. POST - Criar Mensagem",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"content\": \"Minha primeira mensagem\",\n    \"author\": \"Bruno\"\n}"
+						},
+						"url": {
+							"raw": "http://127.0.0.1:5000/api/messages",
+							"protocol": "http",
+							"host": ["127", "0", "0", "1"],
+							"port": "5000",
+							"path": ["api", "messages"]
+						}
+					}
+				},
+				{
+					"name": "3. POST - Segunda Mensagem",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"content\": \"Segunda mensagem de teste\",\n    \"author\": \"Maria\"\n}"
+						},
+						"url": {
+							"raw": "http://127.0.0.1:5000/api/messages",
+							"protocol": "http",
+							"host": ["127", "0", "0", "1"],
+							"port": "5000",
+							"path": ["api", "messages"]
+						}
+					}
+				},
+				{
+					"name": "4. GET - Listar Todas Mensagens",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://127.0.0.1:5000/api/messages",
+							"protocol": "http",
+							"host": ["127", "0", "0", "1"],
+							"port": "5000",
+							"path": ["api", "messages"]
+						}
+					}
+				},
+				{
+					"name": "5. GET - Mensagem Específica",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://127.0.0.1:5000/api/messages/1",
+							"protocol": "http",
+							"host": ["127", "0", "0", "1"],
+							"port": "5000",
+							"path": ["api", "messages", "1"]
+						}
+					}
+				},
+				{
+					"name": "6. PUT - Atualizar Mensagem",
+					"request": {
+						"method": "PUT",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"content\": \"Mensagem atualizada\",\n    \"author\": \"Bruno Oliveira\"\n}"
+						},
+						"url": {
+							"raw": "http://127.0.0.1:5000/api/messages/1",
+							"protocol": "http",
+							"host": ["127", "0", "0", "1"],
+							"port": "5000",
+							"path": ["api", "messages", "1"]
+						}
+					}
+				},
+				{
+					"name": "7. DELETE - Deletar Mensagem",
+					"request": {
+						"method": "DELETE",
+						"header": [],
+						"url": {
+							"raw": "http://127.0.0.1:5000/api/messages/2",
+							"protocol": "http",
+							"host": ["127", "0", "0", "1"],
+							"port": "5000",
+							"path": ["api", "messages", "2"]
+						}
+					}
+				},
+				{
+					"name": "8. GET - Erro 404",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://127.0.0.1:5000/api/messages/999",
+							"protocol": "http",
+							"host": ["127", "0", "0", "1"],
+							"port": "5000",
+							"path": ["api", "messages", "999"]
+						}
+					}
+				},
+				{
+					"name": "9. POST - Erro Validação",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"author\": \"Teste\"\n}"
+						},
+						"url": {
+							"raw": "http://127.0.0.1:5000/api/messages",
+							"protocol": "http",
+							"host": ["127", "0", "0", "1"],
+							"port": "5000",
+							"path": ["api", "messages"]
+						}
+					}
+				}
+			]
+		},
+		{
+			"name": "FastAPI",
+			"item": [
+				{
+					"name": "1. Hello World",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://127.0.0.1:8000/",
+							"protocol": "http",
+							"host": ["127", "0", "0", "1"],
+							"port": "8000",
+							"path": [""]
+						}
+					}
+				},
+				{
+					"name": "2. POST - Criar Mensagem",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"content\": \"Primeira mensagem no FastAPI\",\n    \"author\": \"Bruno\"\n}"
+						},
+						"url": {
+							"raw": "http://127.0.0.1:8000/api/messages",
+							"protocol": "http",
+							"host": ["127", "0", "0", "1"],
+							"port": "8000",
+							"path": ["api", "messages"]
+						}
+					}
+				},
+				{
+					"name": "3. POST - Mensagem Sem Autor",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"content\": \"Mensagem sem autor especificado\"\n}"
+						},
+						"url": {
+							"raw": "http://127.0.0.1:8000/api/messages",
+							"protocol": "http",
+							"host": ["127", "0", "0", "1"],
+							"port": "8000",
+							"path": ["api", "messages"]
+						}
+					}
+				},
+				{
+					"name": "4. POST - Terceira Mensagem",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"content\": \"Terceira mensagem\",\n    \"author\": \"João\"\n}"
+						},
+						"url": {
+							"raw": "http://127.0.0.1:8000/api/messages",
+							"protocol": "http",
+							"host": ["127", "0", "0", "1"],
+							"port": "8000",
+							"path": ["api", "messages"]
+						}
+					}
+				},
+				{
+					"name": "5. GET - Listar Todas Mensagens",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://127.0.0.1:8000/api/messages",
+							"protocol": "http",
+							"host": ["127", "0", "0", "1"],
+							"port": "8000",
+							"path": ["api", "messages"]
+						}
+					}
+				},
+				{
+					"name": "6. GET - Mensagem Específica",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://127.0.0.1:8000/api/messages/1",
+							"protocol": "http",
+							"host": ["127", "0", "0", "1"],
+							"port": "8000",
+							"path": ["api", "messages", "1"]
+						}
+					}
+				},
+				{
+					"name": "7. PUT - Atualizar Mensagem",
+					"request": {
+						"method": "PUT",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"content\": \"Mensagem atualizada no FastAPI\",\n    \"author\": \"Bruno Oliveira\"\n}"
+						},
+						"url": {
+							"raw": "http://127.0.0.1:8000/api/messages/1",
+							"protocol": "http",
+							"host": ["127", "0", "0", "1"],
+							"port": "8000",
+							"path": ["api", "messages", "1"]
+						}
+					}
+				},
+				{
+					"name": "8. DELETE - Deletar Mensagem",
+					"request": {
+						"method": "DELETE",
+						"header": [],
+						"url": {
+							"raw": "http://127.0.0.1:8000/api/messages/2",
+							"protocol": "http",
+							"host": ["127", "0", "0", "1"],
+							"port": "8000",
+							"path": ["api", "messages", "2"]
+						}
+					}
+				},
+				{
+					"name": "9. GET - Erro 404",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://127.0.0.1:8000/api/messages/999",
+							"protocol": "http",
+							"host": ["127", "0", "0", "1"],
+							"port": "8000",
+							"path": ["api", "messages", "999"]
+						}
+					}
+				},
+				{
+					"name": "10. POST - Erro Validação Pydantic",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"author\": \"Teste\"\n}"
+						},
+						"url": {
+							"raw": "http://127.0.0.1:8000/api/messages",
+							"protocol": "http",
+							"host": ["127", "0", "0", "1"],
+							"port": "8000",
+							"path": ["api", "messages"]
+						}
+					}
+				}
+			]
+		}
+	]
+}
